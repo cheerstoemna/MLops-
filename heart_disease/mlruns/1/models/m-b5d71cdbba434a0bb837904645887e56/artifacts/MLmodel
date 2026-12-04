@@ -1,0 +1,24 @@
+artifact_path: /home/amouna/ml_project/heart_disease/mlruns/1/models/m-b5d71cdbba434a0bb837904645887e56/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-b5d71cdbba434a0bb837904645887e56
+model_size_bytes: 1233879
+model_uuid: m-b5d71cdbba434a0bb837904645887e56
+prompts: null
+run_id: dd106452c8a54445aeb393bf62907d73
+utc_time_created: '2026-12-04 11:53:30.390088'
